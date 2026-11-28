@@ -4,7 +4,7 @@ Code for the paper *Toward All-Optical Spacecraft Nodes: A Systems Approach to C
 
 It reproduces Figs. 2–4 and every computed number in the paper, so anyone can check or extend the analysis.
 
-**Version:** 2.0, matching manuscript draft v2.0 (November 27, 2026).
+**Version:** 2.0, matching the manuscript submitted to IEEE Transactions on Aerospace and Electronic Systems (November 2026) and its drafts v2.0 and v2.1. Draft v2.1 changed only text and references; no computed values changed.
 
 ## Contents
 
